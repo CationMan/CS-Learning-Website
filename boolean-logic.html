@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Boolean Logic | CS Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <span class="logo-icon">⌘</span>
+        <span>CS Learning Hub</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="class11.html">Class 11</a>
+        <a href="class12.html">Class 12</a>
+        <a href="index.html#resources">Resources</a>
+    </nav>
+
+    <button id="themeButton" class="theme-button">◐</button>
+
+</header>
+
+
+<main>
+
+    <!-- PAGE HEADER -->
+
+    <section class="section topic-hero">
+
+        <div class="section-heading">
+
+            <span>CLASS 11 • COMPUTER SYSTEMS & ORGANISATION</span>
+
+            <h1>Boolean Logic</h1>
+
+            <p>
+                Learn how computers use logical operations to make
+                decisions and process binary information.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="topic-section">
+
+        <div class="topic-content">
+
+            <span class="topic-label">01 • FUNDAMENTALS</span>
+
+            <h2>What is Boolean Logic?</h2>
+
+            <p>
+                Boolean logic is a system of logic that works with
+                two possible values: <strong>True</strong> and
+                <strong>False</strong>.
+            </p>
+
+            <p>
+                Computers use Boolean logic extensively because
+                electronic circuits can represent two states,
+                such as ON/OFF or 1/0.
+            </p>
+
+            <div class="concept-box">
+
+                <h3>Think of it simply</h3>
+
+                <p>
+                    Boolean logic is basically a way of answering
+                    questions whose answers can be either
+                    <strong>YES</strong> or <strong>NO</strong>.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOLEAN VALUES -->
+
+    <section class="topic-section">
+
+        <div class="topic-content">
+
+            <span class="topic-label">02 • BOOLEAN VALUES</span>
+
+            <h2>True and False</h2>
+
+            <div class="boolean-grid">
+
+                <div class="boolean-card true-card">
+                    <div class="boolean-symbol">1</div>
+                    <h3>True</h3>
+                    <p>
+                        Represents an ON or logically true condition.
+                    </p>
+                </div>
+
+                <div class="boolean-card false-card">
+                    <div class="boolean-symbol">0</div>
+                    <h3>False</h3>
+                    <p>
+                        Represents an OFF or logically false condition.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOGIC OPERATORS -->
+
+    <section class="topic-section">
+
+        <div class="topic-content">
+
+            <span class="topic-label">03 • LOGIC OPERATORS</span>
+
+            <h2>Basic Logic Operations</h2>
+
+            <p>
+                Logic gates perform operations on Boolean values.
+                The most important operations are AND, OR and NOT.
+            </p>
+
+
+            <div class="logic-grid">
+
+                <div class="logic-card">
+
+                    <div class="logic-symbol">AND</div>
+
+                    <h3>AND</h3>
+
+                    <p>
+                        The output is TRUE only when both inputs
+                        are TRUE.
+                    </p>
+
+                    <div class="logic-example">
+                        1 AND 1 = 1
+                    </div>
+
+                </div>
+
+
+                <div class="logic-card">
+
+                    <div class="logic-symbol">OR</div>
+
+                    <h3>OR</h3>
+
+                    <p>
+                        The output is TRUE when at least one input
+                        is TRUE.
+                    </p>
+
+                    <div class="logic-example">
+                        1 OR 0 = 1
+                    </div>
+
+                </div>
+
+
+                <div class="logic-card">
+
+                    <div class="logic-symbol">NOT</div>
+
+                    <h3>NOT</h3>
+
+                    <p>
+                        NOT reverses the Boolean value.
+                    </p>
+
+                    <div class="logic-example">
+                        NOT 1 = 0
+                    </div>
+
+                </div>
+
+
+                <div class="logic-card">
+
+                    <div class="logic-symbol">XOR</div>
+
+                    <h3>XOR</h3>
+
+                    <p>
+                        The output is TRUE when the two inputs
+                        are different.
+                    </p>
+
+                    <div class="logic-example">
+                        1 XOR 0 = 1
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTERACTIVE LOGIC GATE LAB -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">04 • INTERACTIVE LOGIC LAB</span>
+
+        <h2>Build a Logic Gate</h2>
+
+        <p>
+            Choose a gate and switch the inputs ON or OFF.
+            Watch the output change instantly.
+        </p>
+
+
+        <div class="gate-lab">
+
+            <div class="gate-controls">
+
+                <button class="gate-button active" data-gate="AND">
+                    AND
+                </button>
+
+                <button class="gate-button" data-gate="OR">
+                    OR
+                </button>
+
+                <button class="gate-button" data-gate="XOR">
+                    XOR
+                </button>
+
+                <button class="gate-button" data-gate="NAND">
+                    NAND
+                </button>
+
+                <button class="gate-button" data-gate="NOR">
+                    NOR
+                </button>
+
+            </div>
+
+
+            <div class="gate-visual">
+
+
+                <div class="gate-input">
+
+                    <span>INPUT A</span>
+
+                    <button
+                        class="switch"
+                        id="gateInputA"
+                    >
+                        0
+                    </button>
+
+                </div>
+
+
+                <div class="gate-arrow">
+                    →
+                </div>
+
+
+                <div class="gate-shape">
+
+                    <span id="gateName">
+                        AND
+                    </span>
+
+                </div>
+
+
+                <div class="gate-arrow">
+                    →
+                </div>
+
+
+                <div class="gate-input">
+
+                    <span>INPUT B</span>
+
+                    <button
+                        class="switch"
+                        id="gateInputB"
+                    >
+                        0
+                    </button>
+
+                </div>
+
+
+                <div class="gate-arrow">
+                    →
+                </div>
+
+
+                <div class="gate-output">
+
+                    <span>OUTPUT</span>
+
+                    <div
+                        class="output-light"
+                        id="gateOutput"
+                    >
+                        0
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- TRUTH TABLE -->
+
+    <section class="topic-section">
+
+        <div class="topic-content">
+
+            <span class="topic-label">05 • TRUTH TABLE</span>
+
+            <h2>AND Truth Table</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>A</th>
+                            <th>B</th>
+                            <th>A AND B</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                        </tr>
+
+                        <tr>
+                            <td>0</td>
+                            <td>1</td>
+                            <td>0</td>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>0</td>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>1</td>
+                            <td>1</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DE MORGAN -->
+
+    <section class="topic-section">
+
+        <div class="topic-content">
+
+            <span class="topic-label">06 • IMPORTANT</span>
+
+            <h2>De Morgan's Laws</h2>
+
+            <div class="formula-grid">
+
+                <div class="formula-card">
+
+                    <h3>First Law</h3>
+
+                    <p>
+                        NOT (A AND B)
+                    </p>
+
+                    <span>Equivalent to</span>
+
+                    <p>
+                        (NOT A) OR (NOT B)
+                    </p>
+
+                </div>
+
+
+                <div class="formula-card">
+
+                    <h3>Second Law</h3>
+
+                    <p>
+                        NOT (A OR B)
+                    </p>
+
+                    <span>Equivalent to</span>
+
+                    <p>
+                        (NOT A) AND (NOT B)
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUICK REVISION -->
+
+    <section class="topic-section">
+
+        <div class="topic-content">
+
+            <span class="topic-label">07 • QUICK REVISION</span>
+
+            <h2>Remember These</h2>
+
+            <div class="revision-list">
+
+                <div>
+                    <strong>AND</strong>
+                    <span>Both inputs must be TRUE.</span>
+                </div>
+
+                <div>
+                    <strong>OR</strong>
+                    <span>At least one input must be TRUE.</span>
+                </div>
+
+                <div>
+                    <strong>NOT</strong>
+                    <span>Reverses the input.</span>
+                </div>
+
+                <div>
+                    <strong>XOR</strong>
+                    <span>TRUE when the inputs are different.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRACTICE -->
+
+    <section class="resources-section">
+
+        <div>
+
+            <span>PRACTICE</span>
+
+            <h2>Ready to test yourself?</h2>
+
+            <p>
+                We'll add interactive questions and quizzes
+                to every topic in the next stage.
+            </p>
+
+        </div>
+
+        <a href="class11.html" class="primary-button">
+            Back to Class 11 →
+        </a>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="logo">
+        <span class="logo-icon">⌘</span>
+        CS Learning Hub
+    </div>
+
+    <p>Learn • Practice • Understand</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+<script>
+(function () {
+
+    let gateA = 0;
+    let gateB = 0;
+    let selectedGate = "AND";
+
+    const inputA = document.getElementById("gateInputA");
+    const inputB = document.getElementById("gateInputB");
+    const output = document.getElementById("gateOutput");
+    const gateName = document.getElementById("gateName");
+
+    const gateButtons =
+        document.querySelectorAll(".gate-button");
+
+
+    function calculateGate() {
+
+        let result;
+
+        if (selectedGate === "AND") {
+            result = gateA && gateB;
+        }
+        else if (selectedGate === "OR") {
+            result = gateA || gateB;
+        }
+        else if (selectedGate === "XOR") {
+            result = gateA !== gateB ? 1 : 0;
+        }
+        else if (selectedGate === "NAND") {
+            result = !(gateA && gateB) ? 1 : 0;
+        }
+        else if (selectedGate === "NOR") {
+            result = !(gateA || gateB) ? 1 : 0;
+        }
+
+        output.textContent = result;
+
+        output.classList.toggle(
+            "on",
+            result === 1
+        );
+    }
+
+
+    inputA.addEventListener("click", function () {
+
+        gateA = gateA === 0 ? 1 : 0;
+
+        inputA.textContent = gateA;
+
+        inputA.classList.toggle(
+            "on",
+            gateA === 1
+        );
+
+        calculateGate();
+    });
+
+
+    inputB.addEventListener("click", function () {
+
+        gateB = gateB === 0 ? 1 : 0;
+
+        inputB.textContent = gateB;
+
+        inputB.classList.toggle(
+            "on",
+            gateB === 1
+        );
+
+        calculateGate();
+    });
+
+
+    gateButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            gateButtons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            selectedGate =
+                button.dataset.gate;
+
+            gateName.textContent =
+                selectedGate;
+
+            calculateGate();
+        });
+
+    });
+
+
+    calculateGate();
+
+})();
+</script>
+
+</body>
+
+</html>
