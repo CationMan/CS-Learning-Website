@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Memory | CS Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <span class="logo-icon">⌘</span>
+        <span>CS Learning Hub</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="class11.html">Class 11</a>
+        <a href="class12.html">Class 12</a>
+        <a href="index.html#resources">Resources</a>
+    </nav>
+
+    <button id="themeButton" class="theme-button">◐</button>
+
+</header>
+
+
+<main>
+
+<!-- HERO -->
+
+<section class="section topic-hero">
+
+    <div class="section-heading">
+
+        <span>CLASS 11 • COMPUTER SYSTEMS & ORGANISATION</span>
+
+        <h1>Computer Memory</h1>
+
+        <p>
+            Understand how computers store data, how memory is
+            measured, and the difference between primary and
+            secondary storage.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">01 • FUNDAMENTALS</span>
+
+        <h2>What is Computer Memory?</h2>
+
+        <p>
+            Computer memory is the part of a computer system used
+            to store data and instructions so that they can be
+            accessed when required.
+        </p>
+
+        <p>
+            A computer uses different types of memory because
+            different tasks require different combinations of
+            speed, capacity and permanence.
+        </p>
+
+        <div class="concept-box">
+
+            <h3>Think of it simply</h3>
+
+            <p>
+                Think of memory as the computer's workspace.
+                Some memory is extremely fast and temporary,
+                while other storage is slower but can keep
+                your files even after the computer is turned off.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MEMORY HIERARCHY -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">02 • MEMORY TYPES</span>
+
+        <h2>Primary vs Secondary Memory</h2>
+
+        <div class="boolean-grid">
+
+            <div class="boolean-card">
+
+                <div class="boolean-symbol">01</div>
+
+                <h3>Primary Memory</h3>
+
+                <p>
+                    Memory directly accessible by the CPU.
+                    It is used while programs are running.
+                </p>
+
+                <p>
+                    Examples include RAM and ROM.
+                </p>
+
+            </div>
+
+
+            <div class="boolean-card">
+
+                <div class="boolean-symbol">02</div>
+
+                <h3>Secondary Memory</h3>
+
+                <p>
+                    Used for long-term storage of programs,
+                    documents, photos, videos and other files.
+                </p>
+
+                <p>
+                    Examples include HDDs, SSDs and optical storage.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RAM ROM -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">03 • PRIMARY MEMORY</span>
+
+        <h2>RAM and ROM</h2>
+
+        <div class="logic-grid">
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">RAM</div>
+
+                <h3>Random Access Memory</h3>
+
+                <p>
+                    RAM temporarily stores programs and data
+                    that the CPU is actively using.
+                </p>
+
+                <div class="logic-example">
+                    Volatile memory
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">ROM</div>
+
+                <h3>Read Only Memory</h3>
+
+                <p>
+                    ROM stores information that is retained
+                    even when power is removed.
+                </p>
+
+                <div class="logic-example">
+                    Non-volatile memory
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">CACHE</div>
+
+                <h3>Cache Memory</h3>
+
+                <p>
+                    A small and very fast memory that helps
+                    the CPU access frequently needed data quickly.
+                </p>
+
+                <div class="logic-example">
+                    Very high speed
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">STORAGE</div>
+
+                <h3>Secondary Storage</h3>
+
+                <p>
+                    Provides persistent storage for large
+                    amounts of data and files.
+                </p>
+
+                <div class="logic-example">
+                    HDD • SSD
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MEMORY UNITS -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">04 • MEMORY UNITS</span>
+
+        <h2>How is Memory Measured?</h2>
+
+        <p>
+            Computers use different units to describe the amount
+            of data that can be stored.
+        </p>
+
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Unit</th>
+                        <th>Meaning</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Bit</td>
+                        <td>Smallest unit of digital information</td>
+                    </tr>
+
+                    <tr>
+                        <td>Byte</td>
+                        <td>8 bits</td>
+                    </tr>
+
+                    <tr>
+                        <td>Kilobyte (KB)</td>
+                        <td>Approximately 1,000 bytes</td>
+                    </tr>
+
+                    <tr>
+                        <td>Megabyte (MB)</td>
+                        <td>Approximately 1,000 KB</td>
+                    </tr>
+
+                    <tr>
+                        <td>Gigabyte (GB)</td>
+                        <td>Approximately 1,000 MB</td>
+                    </tr>
+
+                    <tr>
+                        <td>Terabyte (TB)</td>
+                        <td>Approximately 1,000 GB</td>
+                    </tr>
+
+                    <tr>
+                        <td>Petabyte (PB)</td>
+                        <td>Approximately 1,000 TB</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INTERACTIVE CONVERTER -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">05 • INTERACTIVE</span>
+
+        <h2>Memory Unit Converter</h2>
+
+        <p>
+            Enter a value and see how it converts into another
+            memory unit.
+        </p>
+
+
+        <div class="logic-demo">
+
+            <div class="input-control">
+
+                <span>VALUE</span>
+
+                <input
+                    id="memoryValue"
+                    type="number"
+                    value="1"
+                    min="0"
+                >
+
+            </div>
+
+
+            <div class="input-control">
+
+                <label for="fromUnit">FROM</label>
+
+                <select id="fromUnit">
+
+                    <option value="bit">Bit</option>
+                    <option value="byte" selected>Byte</option>
+                    <option value="kb">KB</option>
+                    <option value="mb">MB</option>
+                    <option value="gb">GB</option>
+                    <option value="tb">TB</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="gate-arrow">
+                →
+            </div>
+
+
+            <div class="input-control">
+
+                <label for="toUnit">TO</label>
+
+                <select id="toUnit">
+
+                    <option value="bit">Bit</option>
+                    <option value="byte">Byte</option>
+                    <option value="kb" selected>KB</option>
+                    <option value="mb">MB</option>
+                    <option value="gb">GB</option>
+                    <option value="tb">TB</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="logic-result">
+
+                <span>RESULT</span>
+
+                <strong id="memoryResult">0.001</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK REVISION -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">06 • QUICK REVISION</span>
+
+        <h2>Remember These</h2>
+
+        <div class="revision-list">
+
+            <div>
+                <strong>RAM</strong>
+                <span>Temporary and volatile working memory.</span>
+            </div>
+
+            <div>
+                <strong>ROM</strong>
+                <span>Non-volatile memory used to retain information.</span>
+            </div>
+
+            <div>
+                <strong>Cache</strong>
+                <span>Very fast memory used to improve CPU access speed.</span>
+            </div>
+
+            <div>
+                <strong>SSD / HDD</strong>
+                <span>Persistent secondary storage.</span>
+            </div>
+
+            <div>
+                <strong>1 Byte</strong>
+                <span>8 bits.</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK -->
+
+<section class="resources-section">
+
+    <div>
+
+        <span>PRACTICE</span>
+
+        <h2>Ready for the next topic?</h2>
+
+        <p>
+            Continue learning the Class 11 Computer Systems
+            and Organisation unit.
+        </p>
+
+    </div>
+
+    <a href="class11-systems.html" class="primary-button">
+        Back to Unit 1 →
+    </a>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="logo">
+        <span class="logo-icon">⌘</span>
+        CS Learning Hub
+    </div>
+
+    <p>
+        Learn • Practice • Understand
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+
+<script>
+
+const memoryValue =
+    document.getElementById("memoryValue");
+
+const fromUnit =
+    document.getElementById("fromUnit");
+
+const toUnit =
+    document.getElementById("toUnit");
+
+const memoryResult =
+    document.getElementById("memoryResult");
+
+
+const units = {
+
+    bit: 1,
+
+    byte: 8,
+
+    kb: 8000,
+
+    mb: 8000000,
+
+    gb: 8000000000,
+
+    tb: 8000000000000
+
+};
+
+
+function convertMemory() {
+
+    const value =
+        Number(memoryValue.value);
+
+    const from =
+        fromUnit.value;
+
+    const to =
+        toUnit.value;
+
+
+    if (isNaN(value)) {
+
+        memoryResult.textContent = "0";
+
+        return;
+    }
+
+
+    const bits =
+        value * units[from];
+
+    const result =
+        bits / units[to];
+
+
+    if (result >= 1000000) {
+
+        memoryResult.textContent =
+            result.toExponential(4);
+
+    } else {
+
+        memoryResult.textContent =
+            Number(result.toFixed(8));
+
+    }
+
+}
+
+
+memoryValue.addEventListener(
+    "input",
+    convertMemory
+);
+
+fromUnit.addEventListener(
+    "change",
+    convertMemory
+);
+
+toUnit.addEventListener(
+    "change",
+    convertMemory
+);
+
+
+convertMemory();
+
+</script>
+
+</body>
+
+</html>

@@ -1188,3 +1188,24 @@ td {
         flex-direction: column;
     }
 }
+
+.logic-demo input,
+.logic-demo select {
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 600;
+    outline: none;
+}
+
+.logic-demo input:focus,
+.logic-demo select:focus {
+    border-color: var(--primary);
+}
+
+.logic-demo input {
+    width: 120px;
+}
