@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Number Systems | CS Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <span class="logo-icon">⌘</span>
+        <span>CS Learning Hub</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="class11.html">Class 11</a>
+        <a href="class12.html">Class 12</a>
+        <a href="index.html#resources">Resources</a>
+    </nav>
+
+    <button id="themeButton" class="theme-button">◐</button>
+
+</header>
+
+
+<main>
+
+<!-- HERO -->
+
+<section class="section topic-hero">
+
+    <div class="section-heading">
+
+        <span>CLASS 11 • COMPUTER SYSTEMS & ORGANISATION</span>
+
+        <h1>Number Systems</h1>
+
+        <p>
+            Understand how computers represent numbers using
+            binary, decimal, octal and hexadecimal systems.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">01 • FUNDAMENTALS</span>
+
+        <h2>What is a Number System?</h2>
+
+        <p>
+            A number system is a method of representing numbers
+            using a specific set of symbols and rules.
+        </p>
+
+        <p>
+            Humans commonly use the decimal system, while digital
+            computers fundamentally work with binary values.
+        </p>
+
+        <div class="concept-box">
+
+            <h3>Why does a computer use binary?</h3>
+
+            <p>
+                Digital electronic circuits can conveniently represent
+                two distinct states. These states are represented as
+                <strong>0</strong> and <strong>1</strong>.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOUR SYSTEMS -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">02 • NUMBER SYSTEMS</span>
+
+        <h2>The Four Important Systems</h2>
+
+        <div class="logic-grid">
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">BIN</div>
+
+                <h3>Binary</h3>
+
+                <p>
+                    Uses only 0 and 1.
+                </p>
+
+                <div class="logic-example">
+                    Base 2
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">DEC</div>
+
+                <h3>Decimal</h3>
+
+                <p>
+                    The number system commonly used by humans.
+                </p>
+
+                <div class="logic-example">
+                    Base 10
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">OCT</div>
+
+                <h3>Octal</h3>
+
+                <p>
+                    Uses digits from 0 through 7.
+                </p>
+
+                <div class="logic-example">
+                    Base 8
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">HEX</div>
+
+                <h3>Hexadecimal</h3>
+
+                <p>
+                    Uses 0–9 and A–F.
+                </p>
+
+                <div class="logic-example">
+                    Base 16
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PLACE VALUES -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">03 • PLACE VALUE</span>
+
+        <h2>How Number Systems Work</h2>
+
+        <p>
+            Each position in a number has a value determined by
+            the base of the number system.
+        </p>
+
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>System</th>
+                        <th>Base</th>
+                        <th>Allowed symbols</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Binary</td>
+                        <td>2</td>
+                        <td>0, 1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Octal</td>
+                        <td>8</td>
+                        <td>0–7</td>
+                    </tr>
+
+                    <tr>
+                        <td>Decimal</td>
+                        <td>10</td>
+                        <td>0–9</td>
+                    </tr>
+
+                    <tr>
+                        <td>Hexadecimal</td>
+                        <td>16</td>
+                        <td>0–9, A–F</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXAMPLES -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">04 • EXAMPLE</span>
+
+        <h2>Binary to Decimal</h2>
+
+        <p>
+            Consider the binary number:
+        </p>
+
+        <div class="concept-box">
+
+            <h3>1011₂</h3>
+
+            <p>
+                Starting from the right, the place values are
+                powers of 2.
+            </p>
+
+            <p>
+                1 × 2³ + 0 × 2² + 1 × 2¹ + 1 × 2⁰
+            </p>
+
+            <p>
+                = 8 + 0 + 2 + 1
+            </p>
+
+            <p>
+                = <strong>11₁₀</strong>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INTERACTIVE CONVERTER -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">05 • INTERACTIVE</span>
+
+        <h2>Number System Converter</h2>
+
+        <p>
+            Enter a valid value in any supported number system.
+            The other representations will update automatically.
+        </p>
+
+
+        <div class="logic-demo">
+
+            <div class="input-control">
+
+                <label for="numberInput">
+                    VALUE
+                </label>
+
+                <input
+                    id="numberInput"
+                    type="text"
+                    value="255"
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <div class="input-control">
+
+                <label for="numberBase">
+                    BASE
+                </label>
+
+                <select id="numberBase">
+
+                    <option value="2">Binary</option>
+                    <option value="8">Octal</option>
+                    <option value="10" selected>Decimal</option>
+                    <option value="16">Hexadecimal</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <div class="logic-grid">
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">BIN</div>
+
+                <h3>Binary</h3>
+
+                <div
+                    class="logic-example"
+                    id="binaryResult"
+                >
+                    11111111
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">OCT</div>
+
+                <h3>Octal</h3>
+
+                <div
+                    class="logic-example"
+                    id="octalResult"
+                >
+                    377
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">DEC</div>
+
+                <h3>Decimal</h3>
+
+                <div
+                    class="logic-example"
+                    id="decimalResult"
+                >
+                    255
+                </div>
+
+            </div>
+
+
+            <div class="logic-card">
+
+                <div class="logic-symbol">HEX</div>
+
+                <h3>Hexadecimal</h3>
+
+                <div
+                    class="logic-example"
+                    id="hexResult"
+                >
+                    FF
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="numberError"
+            class="concept-box"
+            style="display:none;"
+        >
+            <h3>Invalid value</h3>
+
+            <p>
+                Please enter a valid number for the selected
+                number system.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK REVISION -->
+
+<section class="topic-section">
+
+    <div class="topic-content">
+
+        <span class="topic-label">06 • QUICK REVISION</span>
+
+        <h2>Remember These</h2>
+
+        <div class="revision-list">
+
+            <div>
+                <strong>Binary</strong>
+                <span>Base 2 — digits 0 and 1.</span>
+            </div>
+
+            <div>
+                <strong>Octal</strong>
+                <span>Base 8 — digits 0 through 7.</span>
+            </div>
+
+            <div>
+                <strong>Decimal</strong>
+                <span>Base 10 — digits 0 through 9.</span>
+            </div>
+
+            <div>
+                <strong>Hexadecimal</strong>
+                <span>Base 16 — 0–9 and A–F.</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BACK -->
+
+<section class="resources-section">
+
+    <div>
+
+        <span>NEXT STEP</span>
+
+        <h2>Continue learning</h2>
+
+        <p>
+            Return to Class 11 Unit 1 and explore the remaining
+            Computer Systems and Organisation topics.
+        </p>
+
+    </div>
+
+    <a
+        href="class11-systems.html"
+        class="primary-button"
+    >
+        Back to Unit 1 →
+    </a>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <div class="logo">
+        <span class="logo-icon">⌘</span>
+        CS Learning Hub
+    </div>
+
+    <p>
+        Learn • Practice • Understand
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+
+<script>
+
+const numberInput =
+    document.getElementById("numberInput");
+
+const numberBase =
+    document.getElementById("numberBase");
+
+const binaryResult =
+    document.getElementById("binaryResult");
+
+const octalResult =
+    document.getElementById("octalResult");
+
+const decimalResult =
+    document.getElementById("decimalResult");
+
+const hexResult =
+    document.getElementById("hexResult");
+
+const numberError =
+    document.getElementById("numberError");
+
+
+function updateNumberSystems() {
+
+    const value =
+        numberInput.value.trim();
+
+    const base =
+        Number(numberBase.value);
+
+
+    if (value === "") {
+
+        numberError.style.display = "block";
+
+        return;
+    }
+
+
+    const decimal =
+        parseInt(value, base);
+
+
+    if (
+        Number.isNaN(decimal) ||
+        decimal < 0 ||
+        !Number.isSafeInteger(decimal)
+    ) {
+
+        numberError.style.display = "block";
+
+        return;
+    }
+
+
+    numberError.style.display = "none";
+
+
+    binaryResult.textContent =
+        decimal.toString(2);
+
+    octalResult.textContent =
+        decimal.toString(8);
+
+    decimalResult.textContent =
+        decimal.toString(10);
+
+    hexResult.textContent =
+        decimal.toString(16).toUpperCase();
+
+}
+
+
+numberInput.addEventListener(
+    "input",
+    updateNumberSystems
+);
+
+numberBase.addEventListener(
+    "change",
+    updateNumberSystems
+);
+
+
+updateNumberSystems();
+
+</script>
+
+</body>
+
+</html>
